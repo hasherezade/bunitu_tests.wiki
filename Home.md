@@ -115,6 +115,12 @@ REQUEST:
 00 01 01 00 00 01 00 00 00 00 00 00 67 ab a0 32 05 00 04 04 05 38 99 82 13 e0 64 0a 26 c0 00 00 00 00 00 00 b9 f0 00 00 00 00 00 00
 sent!
 response len: 0
+time since rebooot: 4:14
+REQUEST:
+00 01 01 00 00 01 00 00 00 00 00 00 67 ab a0 32 05 00 0e 04 05 38 99 82 13 e0 64 0a 26 c0 00 00 00 00 00 00 b9 f0 00 00 00 00 00 00
+sent!
+response len: 0
+[...]
 </pre>
 <br/>
 <b>./cnc2_test.py</b><br/>
