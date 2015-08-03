@@ -9,7 +9,8 @@ Files:
 + <b>cnc2_test.py</b> - checks if the given host is a Bunitu Tunneling C&C (communicate with C&C#2)
 + bunitucommon.py - set of common functions for scripts to communicate with bunitu C&Cs
 + util.py - set of general utility functions for scripts to communicate with bunitu C&Cs
-<hr/>
+
+<hr></hr>
 Constants:<br/>
 <b>util.py:</b><br/>
 <pre>
