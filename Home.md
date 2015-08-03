@@ -118,7 +118,7 @@ response len: 0
 </pre>
 <br/>
 <b>./cnc2_test.py</b><br/>
-The script sends the registration request once, and waits for the response of the remote server. If the remote server is a Bunitu Tunnel (C&C#2) it responds by the internal protocol (asks the bot to check connection with Google).
+The script sends the registration request once, and waits for the response of the remote server. If the remote server is a Bunitu Tunnel (C&C#2) it responds by the internal protocol (asks the bot to check connection with Google).<br/>The script returns True in a case, if the response of the server follow the Bunitu protocol, False otherwise.
 <pre>
 <b>$ ./cnc2_test.py</b>
 Bot ID:
