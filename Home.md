@@ -98,5 +98,40 @@ optional arguments:
                         (0x16ec1a31)
   --timeout CNC_TIMEOUT
                         Timeout fot C&C response, default=3
-
+</pre>
+<hr/>
+_**Usage Examples:**_
+<br/><br/>
+<b>./cnc1_test.py</b><br/>
+The script sends the registration request in a loop, to keep the host registered in C&C#1:
+<pre>
+<b>$ ./cnc1_test.py </b>
+Bot ID:
+05 38 99 82 13 e0 64 0a 26 c0
+#
+C&C#1: 62.212.66.85:53
+time since rebooot: 4:4
+REQUEST:
+00 01 01 00 00 01 00 00 00 00 00 00 67 ab a0 32 05 00 04 04 05 38 99 82 13 e0 64 0a 26 c0 00 00 00 00 00 00 b9 f0 00 00 00 00 00 00
+sent!
+response len: 0
+</pre>
+<br/>
+<b>./cnc2_test.py</b><br/>
+The script sends the registration request once, and waits for the response of the remote server. If the remote server is a Bunitu Tunnel (C&C#2) it responds by the internal protocol (asks the bot to check connection with Google).
+<pre>
+<b>$ ./cnc2_test.py</b>
+Bot ID:
+03 60 13 af 0b 80 4d bc 17 00
+#
+C&C#2 (Tunnel): 95.211.178.145:53
+RESPONSE, len: 75
+2e 00 00 00 03 60 13 af 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 01 00 00 00 00 00 00 00 00 bc 79 ab 3f 01 67 6f 6f 67 6c 65 2e 63 6f 6d 00 50 00 15 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 ff ff ff ff
+LEN : 2e = 46
+LEN : 15 = 21
+Packages: 2
+> DNS_QUERY: google.com
+True
+<b>echo $?</b>
+1
 </pre>
