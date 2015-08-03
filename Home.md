@@ -14,24 +14,38 @@ Files:
 Constants:<br/>
 <b>util.py:</b><br/>
 <pre>
-REBOOT_TIME = 1434924029619    # (arbitrary chosen) fake time of last system reboot in millisec
+REBOOT_TIME = 1434924029619    # (arbitrary chosen) fake time of last
+                               # system reboot in millisec
 </pre>
 <b>cnc1_test.py:</b><br/>
 <pre>
-HOST_1 = 'ns3.joinparty4beer.xyz'    # hardcoded in the sample: b71832a8326b598208f49bf13e5b961f 
+HOST_1 = 'ns3.joinparty4beer.xyz'        # hardcoded in the sample:
+                                         # b71832a8326b598208f49bf13e5b961f
+
 PORT_1 = 53                    # typical for Bunitu
-MALWARE_VERSION = 0xf0b9       # hardcoded in the sample: b71832a8326b598208f49bf13e5b961f 
-XORVALUE = 0x16ec1a31          # value used in calculation of C&C IP, may be different for different version
+
+MALWARE_VERSION = 0xf0b9       # hardcoded in the sample:
+                               # b71832a8326b598208f49bf13e5b961f
+
+XORVALUE = 0x16ec1a31          # value used in calculation of C&C IP,
+                               # may be different for different version
+
 HARD_TICKS = 0x67701bf6        # arbitrary chosen value
 TIMEOUT = 1
 </pre>
 <b>cnc1_test.py:</b><br/>
 <pre>
 VERBOSE = False
-TUNNEL_HOST = 'ns1.joinparty4beer.xyz    # hardcoded in the sample: b71832a8326b598208f49bf13e5b961f 
+TUNNEL_HOST = 'ns1.joinparty4beer.xyz    # hardcoded in the sample:
+                                         # b71832a8326b598208f49bf13e5b961f
+
 PORT_1 = 53                    # typical for Bunitu
-MALWARE_VERSION = 0xf0b9       # hardcoded in the sample: b71832a8326b598208f49bf13e5b961f 
-XORVALUE = 0x16ec1a31          # value used in calculation of C&C IP, may be different for different version
+
+MALWARE_VERSION = 0xf0b9       # hardcoded in the sample:
+                               # b71832a8326b598208f49bf13e5b961f
+
+XORVALUE = 0x16ec1a31          # value used in calculation of C&C IP, may be 
+                               # different for different version
 TIMEOUT = 3
 </pre>
 <hr/>
