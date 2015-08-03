@@ -1,0 +1,1 @@
+Authors: hasherezade (Malwarebytes) & Sergei Frankoff (Sentrant)
