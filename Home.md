@@ -1,7 +1,5 @@
 Scripts for communication with Bunitu Trojan C&amp;Cs<br/>
-==========
-Authors:<br/>
-hasherezade (Malwarebytes) & Sergei Frankoff (Sentrant)<br/>
+-
 
 <u>Use at your own risk!</u><br/>
 
