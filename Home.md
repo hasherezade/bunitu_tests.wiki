@@ -3,7 +3,7 @@ Scripts for communication with Bunitu Trojan C&amp;Cs<br/>
 
 <u>Use at your own risk!</u><br/>
 
-Files:
+**_Files:_**
 
 + <b>cnc1_test.py</b> - registers your host as a proxy bot in the Bunitu botnet (communicate with C&C#1)
 + <b>cnc2_test.py</b> - checks if the given host is a Bunitu Tunneling C&C (communicate with C&C#2)
@@ -11,7 +11,8 @@ Files:
 + util.py - set of general utility functions for scripts to communicate with bunitu C&Cs
 
 <hr></hr>
-Constants:<br/>
+_**Constants:**_<br/><br/>
+<p>
 <b>util.py:</b><br/>
 <pre>
 REBOOT_TIME = 1434924029619    # (arbitrary chosen) fake time of last
@@ -48,8 +49,9 @@ XORVALUE = 0x16ec1a31          # value used in calculation of C&C IP, may be
                                # different for different version
 TIMEOUT = 3
 </pre>
+</p>
 <hr/>
-Options:
+_**Options:**_
 <pre>
 <b>./cnc1_test.py</b> --help
 usage: cnc1_test.py [-h] [--id NEW_ID] [--genid] [--once] [--ip CNC_IP]
