@@ -16,7 +16,6 @@ first submission date : dropper md5 : DLL md5 :  dll name
 + 2015-08-05 : 
    + ? : 
       + 4b682b9cbdb45e6da2fc23494622b64c : sptoled.dll
-...
 + 2015-07-21 : 
    + ac4e05a013705fd268e02a97c15d6f79 : 
       + b71832a8326b598208f49bf13e5b961f : lyhbyjo.dll
