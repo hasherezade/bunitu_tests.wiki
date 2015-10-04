@@ -5,6 +5,7 @@ This samples are 'almost' the same like the original Bunitu DLLs - the only diff
 + naukgol.exe : https://malwr.com/analysis/YmNkZjQ5ZDI3YTU2NDEyMjg5ZTQ0NGU2OWY0M2Y1MGU/
 + mlicnai.exe : https://malwr.com/analysis/ZDRmYTAzOWE0NDczNGMxZGE5NGU1NjExNTQ0ZDc3Yzg/
 + dhorald.exe : https://malwr.com/analysis/NTIxZjQ5YzhhNDk2NDVhYzk2ZjUyYTIzM2FmMDMxYjU/
++ sxiaqmb.exe : https://malwr.com/analysis/MWIyOThhNzNkMTEzNGUzZDlhY2ViZDU4YTkxOGM2OGU/
 
 + binkoer.exe : https://malwr.com/analysis/ZDViNTY3ODY2Zjg1NDRmZjk4ZDZkMjU0NDIwN2FlNTY/
 + kspweaj.exe : https://malwr.com/analysis/ZGEwY2JlZGY2NzM2NDAxOGJlMjk1Zjg3NmJjZDJiM2Q/
