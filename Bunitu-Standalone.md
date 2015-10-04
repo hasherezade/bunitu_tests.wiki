@@ -10,3 +10,5 @@ This samples are 'almost' the same like the original Bunitu DLLs - the only diff
 + lyhbyjo.exe : https://malwr.com/analysis/ZDQ2YzMyNTQ2ZTZkNGE1OGIwZTc3Nzg0NTgwYTk2ZDQ/
 + ynfucvu.exe : https://malwr.com/analysis/NWI0ZTY3MmExNzYwNDZkNjg4YWQwY2E1M2RkMDA2YWU/
 <br/>
+
+_Each name corresponds to the name of appropriate DLL (see: https://github.com/hasherezade/bunitu_tests/wiki/Bunitu-Gallery)_
