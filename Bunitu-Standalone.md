@@ -3,6 +3,7 @@ Standalone versions of Bunitu Botnet Agents
 This samples are 'almost' the same like the original Bunitu DLLs - the only difference is that they are <b>patched</b> in order to run as EXEs.
 <br/>
 + naukgol.exe : https://malwr.com/analysis/YmNkZjQ5ZDI3YTU2NDEyMjg5ZTQ0NGU2OWY0M2Y1MGU/
++ mlicnai.exe : https://malwr.com/analysis/ZDRmYTAzOWE0NDczNGMxZGE5NGU1NjExNTQ0ZDc3Yzg/
 
 + binkoer.exe : https://malwr.com/analysis/ZDViNTY3ODY2Zjg1NDRmZjk4ZDZkMjU0NDIwN2FlNTY/
 + kspweaj.exe : https://malwr.com/analysis/ZGEwY2JlZGY2NzM2NDAxOGJlMjk1Zjg3NmJjZDJiM2Q/
