@@ -8,10 +8,9 @@ This samples are 'almost' the same like the original Bunitu DLLs - the only diff
 + sxiaqmb.exe : https://malwr.com/analysis/MWIyOThhNzNkMTEzNGUzZDlhY2ViZDU4YTkxOGM2OGU/
 + binkoer.exe : https://malwr.com/analysis/MzRkNDdjYmY4NjlmNGVjYjlhMDcyNDA1MzRiYzUxNTM/
 + kspweaj.exe : https://malwr.com/analysis/ZWM4OTE5ODdlMGU0NGZkN2JhMzhhZjQ2NTZkOWU3MzU/
-<hr/>
-+ sptoled.exe : https://malwr.com/analysis/NzdlNTQzMGY3M2NhNDhlZWI5MWZjNGVlNTMxYTI1ZDI/
-+ lyhbyjo.exe : https://malwr.com/analysis/ZDQ2YzMyNTQ2ZTZkNGE1OGIwZTc3Nzg0NTgwYTk2ZDQ/
-+ ynfucvu.exe : https://malwr.com/analysis/NWI0ZTY3MmExNzYwNDZkNjg4YWQwY2E1M2RkMDA2YWU/
++ sptoled.exe : https://malwr.com/analysis/ZDU3Nzk1NmJmNmQyNDQ5MDg2MzQ4NWM0ZjQyNzE3MzE/
++ lyhbyjo.exe : https://malwr.com/analysis/N2FmODc1N2JhMjQwNGQwODkxYjFiOTYzZjIxN2QxODQ/
++ ynfucvu.exe : https://malwr.com/analysis/ODJkMzRmYzhlNjBkNDVmMTlmYThjOWY0YTU2MTMxYjA/
 <br/>
 
 _Each name corresponds to the name of appropriate DLL (see: https://github.com/hasherezade/bunitu_tests/wiki/Bunitu-Gallery)_
