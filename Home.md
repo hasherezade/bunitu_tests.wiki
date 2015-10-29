@@ -10,6 +10,7 @@ Scripts for communication with Bunitu Trojan C&amp;Cs<br/>
 + bunitucommon.py - set of common functions for scripts to communicate with bunitu C&Cs
 + util.py - set of general utility functions for scripts to communicate with bunitu C&Cs
 
+(_See also:_ https://gist.github.com/hasherezade/a49dcd643d83e98cf21d)
 <hr></hr>
 _**Constants:**_<br/><br/>
 <p>
