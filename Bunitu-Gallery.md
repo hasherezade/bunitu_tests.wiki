@@ -3,6 +3,15 @@ Bunitu samples with dedicated droppers
 <pre>
 first submission date : dropper MD5 : DLL MD5 :  DLL name
 </pre>
++ 2015-11-17 : 
+   + 1c7b71d0f962d06bf579b9cc48a1a4a8
+      + eb9d68b2375788e10a946813831e03b6 : etammus.dll
++ 2015-11-17 : 
+   + 5dc9c2e1f9d860ab946da37fbb12c297
+      + cae7961cb643abd8abafb7030db4ec0e : aumiluk.dll
++ 2015-11-17 : 
+   + ed6f43fed6ba216f19fbdfddd42c33fe
+      + 7b3298d053aa56631859b178b648dbf4 : vuolgjo.dll
 + 2015-10-28 : 
    + 5608bc6a52a8268fe279f73bb4f5ccf5
       + 9670266bc2f16b8ecbe5944b88319812 : vuolgjo.dll
